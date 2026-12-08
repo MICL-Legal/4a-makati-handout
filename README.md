@@ -12,4 +12,4 @@ Built from 32 pre-session forms. Two constraints shaped it:
 ## December 2026 — 4A AI Bootcamp
 - [AI Handover Portal](https://micl-legal.github.io/4a-makati-handout/ai-handover.html)
 - [English](https://micl-legal.github.io/4a-makati-handout/bootcamp.html) | [繁體中文](https://micl-legal.github.io/4a-makati-handout/bootcamp-zh.html)
-- Read [AGENTS.md](AGENTS.md) before editing. Working v1.5 HTML; latest PPT upload pending. The October session above is historical.
+- Read [AGENTS.md](AGENTS.md) before editing. The course overview and teaching deck are at v1.5.1. The October session above is historical.

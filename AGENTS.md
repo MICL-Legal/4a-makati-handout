@@ -24,4 +24,4 @@ Use a pull request for curriculum changes. A file-level CI check is a minimum gu
 中文：任何人修改 PPT 或任一語言網頁，均須在同一 PR 同步更新所有受影響版本，統一版本號並記錄變更。未完成同步及驗證，不得發布。若工具能力不足，必須明確回報，不得假稱完成。
 
 ## AI onboarding
-Read AI-HANDOVER.md and all linked documents before editing. Review actual PPT and both HTML files. Act as a critical instructional design collaborator, discuss substantive changes before implementation, preserve approved decisions, and distinguish proposals from approved work. Use stable curriculum IDs. Report actual access and version gaps. The owner-authorized interim v1.5 HTML updates are not a synchronized release; PPT upload remains pending. Future curriculum changes follow the PR workflow above.
+Read AI-HANDOVER.md and all linked documents before editing. Review actual PPT and both HTML files. Act as a critical instructional design collaborator, discuss substantive changes before implementation, preserve approved decisions, and distinguish proposals from approved work. Use stable curriculum IDs. Report actual access and version gaps. See CHANGELOG.md for the current curriculum version. Future curriculum changes follow the PR workflow above.
