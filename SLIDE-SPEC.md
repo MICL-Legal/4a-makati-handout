@@ -1,6 +1,10 @@
 # Curriculum specification — verified web panels
 This is a web-panel inventory, NOT a verified 51-slide PPT mapping. Stable IDs assigned here; retain them across revisions. Before editing, inspect attached PPT and extend this spec with actual slide IDs, numbers, full text, notes, layout, purpose, prerequisites and acceptance. Do not invent missing speaker notes. The full bilingual HTML is the source for exact current panel text. The purpose summaries below are derived from current panel content; review with owner.
 
+## Course overview / 課程總覽
+PPT mapping verified: slide 2, 課程總覽, speaker notes. Both web handouts use the course-overview anchor before the opening discussion.
+Purpose: use a college club example to show how working through a task and checking AI’s result on Day 1 informs the rules, timing and human review on Day 2. The overview introduces the ten-email Practice 01 without changing its instructions.
+
 ## CUR-001 — First challenge BEFORE / 第一次實作 BEFORE
 Current web order: 1. PPT mapping: unverified.
 Content and purpose: BEFORE · 5 MINUTES How do you work with AI today? Choose one case, open a new chat and work with AI as you normally would. A. Christmas Party Planning Your company is organizing a Christmas party and you are responsible for planning it. Use AI to propose a practical event plan. B. New Employee Onboarding Your company is welcoming new employees and you are responsible for designing their onboarding training. Use AI to propose a practical training plan. If any information is missing or unclear, ask the instructor directly. Save your complete prompts, conversation and answers for later.

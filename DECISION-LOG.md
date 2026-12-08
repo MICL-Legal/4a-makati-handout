@@ -8,3 +8,4 @@ D006 Approved: show examples before revealing answers; preserve speaker guidance
 D007 Approved: PPT and bilingual HTML synchronized; current interim HTML commits allowed while owner manually uploads PPT. Do not treat interim mismatch as a synchronized release.
 D008 Proposed, NOT approved: redesign Practice 01 (reported slide 21) as a coherent email-to-task project with explicit role, deliverable, timing and acceptance. Review downstream practices before deciding. Do not implement automatically.
 D009 Approved: create AI handover package and single entry portal. Future substantive changes require discussion and approval.
+D010 Approved: add the college club opening script to slide 2 notes and both course overviews. Keep the two-day sequence and existing practice instructions.
